@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuzClara · Servicios Eléctricos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">⚡ Luz<span>Clara</span></a>
+        <div>
+            <a href="/">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="/contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-badge">Empresa de Servicios Eléctricos · Desde 2010</div>
+        <h1>
+            LuzClara
+            <span>Energía que transforma</span>
+        </h1>
+        <div class="hero-divider"></div>
+        <p class="hero-desc">
+            Soluciones eléctricas residenciales y comerciales con los más altos estándares de calidad,
+            seguridad y compromiso con nuestros clientes.
+        </p>
+        <div class="hero-btns">
+            <a href="/contacto" class="btn-primary">📩 Contáctanos</a>
+            <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-bar">
+        <div class="stat">
+            <div class="stat-num">+500</div>
+            <div class="stat-label">Clientes</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">15</div>
+            <div class="stat-label">Años de experiencia</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Soporte</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Garantizado</div>
+        </div>
+    </div>
+
+    <!-- SERVICIOS -->
+    <div class="section" id="servicios">
+        <p class="section-tag">Lo que ofrecemos</p>
+        <h2 class="section-heading">Nuestros Servicios</h2>
+
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <div class="servicio-icon">🏠</div>
+                <h3>Instalación Residencial</h3>
+                <p>Instalaciones eléctricas completas para casas y apartamentos con garantía incluida.</p>
+            </div>
+            <div class="servicio-card">
+                <div class="servicio-icon">🏢</div>
+                <h3>Instalación Comercial</h3>
+                <p>Soluciones eléctricas para negocios, oficinas y locales comerciales de cualquier tamaño.</p>
+            </div>
+            <div class="servicio-card">
+                <div class="servicio-icon">🔧</div>
+                <h3>Mantenimiento</h3>
+                <p>Revisión y mantenimiento preventivo de instalaciones eléctricas para evitar fallas.</p>
+            </div>
+            <div class="servicio-card">
+                <div class="servicio-icon">☀️</div>
+                <h3>Paneles Solares</h3>
+                <p>Instalación de energía solar fotovoltaica para reducir tu factura de electricidad.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 LuzClara · Servicios Eléctricos · Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

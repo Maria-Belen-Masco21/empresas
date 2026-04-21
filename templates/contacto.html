@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto · LuzClara</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">⚡ Luz<span>Clara</span></a>
+        <div>
+            <a href="/">Inicio</a>
+            <a href="/#servicios">Servicios</a>
+            <a href="/contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <section class="form-section" style="min-height:100vh; padding-top:7rem;">
+        <div class="form-wrap">
+            <p class="section-tag" style="text-align:center">Estamos para ayudarte</p>
+            <h2 class="section-heading" style="text-align:center; margin-bottom:0">Formulario de Contacto</h2>
+
+            <div class="form-card-main">
+                <form action="/contacto" method="POST">
+                    <div class="form-grid-2">
+                        <div class="field">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="field">
+                            <label for="telefono">Teléfono</label>
+                            <input type="text" id="telefono" name="telefono" placeholder="555-0000" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="" disabled selected>Selecciona un servicio</option>
+                            <option>Instalación Residencial</option>
+                            <option>Instalación Comercial</option>
+                            <option>Mantenimiento</option>
+                            <option>Paneles Solares</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">⚡ Enviar Mensaje</button>
+                </form>
+                <div style="text-align:center; margin-top:1.2rem">
+                    <a href="/" style="color:var(--muted); font-size:0.82rem; text-decoration:none; letter-spacing:1px;">← Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 LuzClara · Servicios Eléctricos · Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
